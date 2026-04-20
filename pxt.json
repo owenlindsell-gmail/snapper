@@ -1,0 +1,50 @@
+{
+    "name": "Snapper",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "Timers": "github:microsoft/arcade-timers#v1.1.0",
+        "arcade-sprite-data": "github:microsoft/arcade-sprite-data#v0.2.1",
+        "color-coded-tilemap": "*",
+        "arcade-tile-util": "github:microsoft/arcade-tile-util#v1.2.0"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.0.14",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj",
+    "palette": [
+        "#000000",
+        "#FFFFFF",
+        "#808000",
+        "#FFFF00",
+        "#800080",
+        "#FF00FF",
+        "#800000",
+        "#FF0000",
+        "#008080",
+        "#00FFFF",
+        "#008000",
+        "#00FF00",
+        "#000080",
+        "#0000FF",
+        "#000000",
+        "#555555"
+    ]
+}
